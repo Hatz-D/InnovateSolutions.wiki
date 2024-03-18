@@ -1,0 +1,1 @@
+Processo de negócio do GetNinjas BPMN
