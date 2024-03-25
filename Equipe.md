@@ -1,3 +1,7 @@
+# Equipe
+
+Encontre abaixo uma descrição profissional de cada um dos colaboradores da InnovateSolutions:
+
 ### Diego Aluizio
 
 Estudante de Ciência da Computação da Universidade Presbiteriana Mackenzie. Atualmente cursando o 5º semestre. Fascinado por computadores e lógica, buscando aprender mais sobre a cada dia.
