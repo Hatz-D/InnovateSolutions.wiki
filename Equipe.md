@@ -1,5 +1,3 @@
-# Equipe
-
 Encontre abaixo uma descrição profissional de cada um dos colaboradores da InnovateSolutions:
 
 ### Diego Aluizio
