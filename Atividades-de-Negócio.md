@@ -6,8 +6,6 @@
 <li>Solicita pelo reembolso do serviço prestado;</li>
 <li>Avalia o serviço prestado e o prestador de serviços;</li>
 <li>Envia mensagem para o prestador de serviços;</li>
-<li> </li>
-<li> </li>
 </ul>
 
 ### Prestador de Serviço
@@ -17,14 +15,14 @@
 <li>Envia mensagem para os clientes;</li>
 <li>Recebe o pagamento do cliente ou não, caso o reembolso tenha sido pedido;</li>
 <li>Recebe o feedback por parte do cliente em relação à prestação de serviço;</li>
-<li> </li>
 </ul>
 
 ### InnovateSolutions
 <ul>
 <li>Notifica os atores das ações (cliente e prestador de serviço);</li>
 <li>Realiza o intermédio do pagamento para o prestador de serviço;</li>
-<li> </li>
-<li> </li>
-<li> </li>
+<li>Realiza o intermédio do reembolso para o cliente;</li>
+<li>Disponibiliza uma ferramenta de conversa por texto (chat);</li>
+<li>Disponibiliza uma ferramenta de feedback;</li>
+<li>Divulga o perfil dos prestadores de serviço para os clientes;</li>
 </ul>
