@@ -1,3 +1,3 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/logo.jpeg" width="700px"/>
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Banner.jpg" width="700px"/>
 </div>
