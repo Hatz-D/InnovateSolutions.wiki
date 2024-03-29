@@ -24,7 +24,7 @@
 <li>Disponibiliza uma ferramenta de avaliação do serviço como um todo (plataforma e prestador);</li>
 <li>Valida a avaliação e repassa para o prestador;</li>
 <li>Cancela o Serviço;</li>
-<li>Notifica as partes em caso de cancelamento;</li>
+<li>Notifica as partes em caso de cancelamento.</li>
 </ul>
 
 ### Prestador
@@ -33,6 +33,6 @@
 <li>Realiza a prestação de um serviço;</li>
 <li>Recebe o pagamento da plataforma ou não, caso o reembolso tenha sido pedido e aprovado;</li>
 <li>Recebe um feedback do serviço realizado por ele;</li>
-<li>Cancela a prestação do serviço;</li>
+<li>Cancela a prestação do serviço.</li>
 </ul>
 
