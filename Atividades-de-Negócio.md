@@ -27,7 +27,7 @@
 <li>Notifica as partes em caso de cancelamento.</li>
 </ul>
 
-## Prestador
+## Prestador de Serviço
 <ul>
 <li>Dialoga com os clientes, para obter informações adicionais do serviço;</li>
 <li>Realiza a prestação de um serviço;</li>
