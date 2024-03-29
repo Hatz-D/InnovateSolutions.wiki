@@ -1,33 +1,38 @@
 ### Cliente
 <ul>
-<li>Realiza o cadastro na plataformma, inserindo as suas informações pessoais e de pagamento;</li>
-<li>Solicita a prestação de um serviço;</li>
-<li>Efetua o pagamento do serviço;</li>
-<li>Solicita pelo reembolso do serviço prestado;</li>
-<li>Avalia o serviço prestado e o prestador de serviços;</li>
-<li>Envia mensagem para o prestador de serviços;</li>
-<li>Cancela a prestação do serviço;</li>
-<li>Confirma que o serviço foi prestado;</li>
+<li>Procura por um serviço na plataforma;</li>
+<li>Solicita a prestação de serviço na plataforma;</li>
+<li>Escolhe o prestador mais adequado para ele;</li>
+<li>Conversa com o prestador por meio de mensagens na plataforma;</li>
+<li>Efetua o pagamento do serviço para plataforma;</li>
+<li>Confirma, pela plataforma, que o serviço foi realizado;</li>
+<li>Solicita reembolso, dentro da plataforma, caso precise;</li>
+<li>Realiza a avaliação do serviço como um todo (prestador e plataforma);</li>
+<li>Solicita cancelamento do serviço pela plataforma.</li>
 </ul>
 
-### Prestador de Serviço
+### Innovate Solutions
 <ul>
-<li>Realiza o cadastro na plataformma, inserindo as suas informações pessoais;</li>
-<li>Realiza o teste de autenticação de perfil;</li>
-<li>Envia mensagem para os clientes;</li>
-<li>Recebe o pagamento do cliente ou não, caso o reembolso tenha sido pedido;</li>
-<li>Recebe o feedback por parte do cliente em relação à prestação de serviço;</li>
-<li>Cancela a prestação do serviço;</li>
-<li>Confirma que o serviço foi prestado;</li>
-</ul>
-
-### InnovateSolutions
-<ul>
-<li>Notifica os atores das ações (cliente e prestador de serviço);</li>
-<li>Realiza o intermédio do pagamento para o prestador de serviço;</li>
-<li>Realiza o intermédio do reembolso para o cliente;</li>
+<li>Seleciona os prestadores qualificados para cada serviço;</li>
 <li>Disponibiliza uma ferramenta de conversa por texto (chat);</li>
-<li>Disponibiliza uma ferramenta de feedback;</li>
-<li>Disponibiliza uma ferramenta de reembolso;</li>
-<li>Divulga o perfil dos prestadores de serviço para os clientes;</li>
+<li>Intermediário se entre prestador e cliente se a tarefa pode ou não ser executada;</li>
+<li>Recebe o pagamento da solicitação do serviço;</li>
+<li>Paga o prestador pelo serviço prestado;</li>
+<li>Valida as solicitações de reembolso;</li>
+<li>Notifica cliente e prestador acerca da solicitação de reembolso;</li>
+<li>Reembolsa o cliente mediante a validação da solicitação de reembolso;</li>
+<li>Disponibiliza uma ferramenta de avaliação do serviço como um todo (plataforma e prestador);</li>
+<li>Valida a avaliação e repassa para o prestador;</li>
+<li>Cancela o Serviço;</li>
+<li>Notifica as partes em caso de cancelamento;</li>
 </ul>
+
+### Prestador
+<ul>
+<li>Dialoga com os clientes, para obter informações adicionais do serviço;</li>
+<li>Realiza a prestação de um serviço;</li>
+<li>Recebe o pagamento da plataforma ou não, caso o reembolso tenha sido pedido e aprovado;</li>
+<li>Recebe um feedback do serviço realizado por ele;</li>
+<li>Cancela a prestação do serviço;</li>
+</ul>
+
