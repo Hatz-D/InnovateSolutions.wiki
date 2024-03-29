@@ -1,4 +1,4 @@
-### Cliente
+## Cliente
 <ul>
 <li>Procura por um serviço na plataforma;</li>
 <li>Solicita a prestação de serviço na plataforma;</li>
@@ -11,7 +11,7 @@
 <li>Solicita cancelamento do serviço pela plataforma.</li>
 </ul>
 
-### Innovate Solutions
+## Innovate Solutions
 <ul>
 <li>Seleciona os prestadores qualificados para cada serviço;</li>
 <li>Disponibiliza uma ferramenta de conversa por texto (chat);</li>
@@ -27,7 +27,7 @@
 <li>Notifica as partes em caso de cancelamento.</li>
 </ul>
 
-### Prestador
+## Prestador
 <ul>
 <li>Dialoga com os clientes, para obter informações adicionais do serviço;</li>
 <li>Realiza a prestação de um serviço;</li>
