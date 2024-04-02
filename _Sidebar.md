@@ -7,7 +7,7 @@
 <li> 🛠️ <a href="https://github.com/Hatz-D/InnovateSolutions/wiki/Processo-de-Neg%C3%B3cio">Processos de Negócio</a></li>
 </ul>
 
-<br>
+<hl>
 
 <strong>Protótipos</strong>
 <ul>
