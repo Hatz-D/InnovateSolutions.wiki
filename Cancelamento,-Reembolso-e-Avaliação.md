@@ -13,7 +13,3 @@
 <h2>Avaliação</h2>
 
 <img src="" alt="Avaliação">
-
-<h2>Login</h2>
-
-<img src="" alt="Login">
