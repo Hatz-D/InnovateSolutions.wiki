@@ -1,19 +1,19 @@
-Membro do time responsável: Diogo Lourenzon Hatz
+# Membro do time responsável: Diogo Lourenzon Hatz
 
 <hr>
 
-<h1>Perfil de Usuário</h1>
+<h2>Perfil de Usuário</h2>
 
 <img src="" alt="Perfil de usuário">
 
-<h1>Lista de Solicitações</h1>
+<h2>Lista de Solicitações</h2>
 
 <img src="" alt="Lista de solicitações">
 
-<h1>Acompanhamento da Solicitação</h1>
+<h2>Acompanhamento da Solicitação</h2>
 
 <img src="" alt="Acompanhamento da solicitação">
 
-<h1>Chat de Mensagens</h1>
+<h2>Chat de Mensagens</h2>
 
 <img src="" alt="Chat de mensagens">
