@@ -4,16 +4,16 @@
 
 <h2>Perfil de Usuário</h2>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/perfil.PNG" alt="Perfil de usuário">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Cliente.png" alt="Perfil de usuário">
 
 <h2>Lista de Solicitações</h2>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/lista.PNG" alt="Lista de solicitações">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Pedidos%20Cliente.png" alt="Lista de solicitações">
 
 <h2>Acompanhamento da Solicitação</h2>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/acompanhamento.PNG" alt="Acompanhamento da solicitação">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Cliente.png" alt="Acompanhamento da solicitação">
 
 <h2>Chat de Mensagens</h2>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/chat.PNG" alt="Chat de mensagens">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Chat%20de%20Texto.png" alt="Chat de mensagens">
