@@ -2,14 +2,11 @@
 
 <hr>
 
-<h2>Cancelamento</h2>
+<h2>Home</h2>
 
-<img src="" alt="Cancelamento">
+<img src="" alt="Home">
 
-<h2>Reembolso</h2>
+<h2>Login</h2>
 
-<img src="" alt="Reembolso">
+<img src="" alt="Login">
 
-<h2>Avaliação</h2>
-
-<img src="" alt="Avaliação">
