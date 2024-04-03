@@ -26,4 +26,12 @@
 
 <h2>Perfil de Usuário</h2>
 
-<img src="" alt="Chat de mensagens">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Prestador.png" alt="Perfil de usuário">
+
+<h2>Lista de Solicitações</h2>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador.png" alt="Lista de solicitações">
+
+<h2>Acompanhamento da Solicitação</h2>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
