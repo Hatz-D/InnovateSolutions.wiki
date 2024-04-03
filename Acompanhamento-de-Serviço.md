@@ -2,6 +2,8 @@
 
 <hr>
 
+<h1>Visão do Cliente</h1>
+
 <h2>Perfil de Usuário</h2>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Cliente.png" alt="Perfil de usuário">
@@ -17,3 +19,11 @@
 <h2>Chat de Mensagens</h2>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Chat%20de%20Texto.png" alt="Chat de mensagens">
+
+<hr>
+
+<h1>Visão do Prestador</h1>
+
+<h2>Perfil de Usuário</h2>
+
+<img src="" alt="Chat de mensagens">
