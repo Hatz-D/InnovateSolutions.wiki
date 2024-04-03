@@ -2,6 +2,8 @@
 
 <hr>
 
+<h1>Visão do Cliente</h1>
+
 <h2>Cancelamento</h2>
 
 <img src="" alt="Cancelamento">
@@ -13,3 +15,11 @@
 <h2>Avaliação</h2>
 
 <img src="" alt="Avaliação">
+
+<hr>
+
+<h1>Visão do Prestador</h1>
+
+<h2>Cancelamento</h2>
+
+<img src="" alt="Cancelamento">
