@@ -22,6 +22,6 @@
 
 <h1>Visão do Prestador</h1>
 
-<h2>XXX</h2>
+<h2>Prestador Aceita o Serviço</h2>
 
-<img src="" alt="Pagamento">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Prestador%20Aceitar%20Servi%C3%A7o.png" alt="Pagamento">
