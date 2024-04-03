@@ -4,9 +4,9 @@
 
 <h2>Home</h2>
 
-<img src="" alt="Home">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
 
 <h2>Login</h2>
 
-<img src="" alt="Login">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Login.png" alt="Login">
 
