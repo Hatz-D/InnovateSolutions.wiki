@@ -6,14 +6,17 @@
 
 <h2>Cancelamento</h2>
 Tela onde acontece a solicitação de cancelamento. Nela o cliente confirma se realmente deseja prosseguir e que está ciente de que pagará uma taxa. Além disso também é informado o prazo de revisão, valor total do pedido e a data em que ele foi solicitado.
+
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Cancelamento%20Cliente.png" alt="Cancelamento">
 
 <h2>Reembolso</h2>
 Tela onde o cliente solicita o reembolso. Nela ele deverá preencher uma caixa de texto justificando o cancelamento e enviar a justificativa para análise. Também são exibidos o valor total do serviço, o dia em que ele foi solicitado e o prazo de revisão. 
+
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Reembolso%20Cliente.png" alt="Reembolso">
 
 <h2>Avaliação do Serviço</h2>
 Tela onde ocorre a avaliação do serviço prestado. Nela o cliente deve realizar uma avaliação de 1 a 5 estrelas e pode deixar comentários.
+
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Avalia%C3%A7%C3%A3o%20Cliente.png" alt="Avaliação">
 
 <hr>
@@ -22,8 +25,10 @@ Tela onde ocorre a avaliação do serviço prestado. Nela o cliente deve realiza
 
 <h2>Cancelamento</h2>
 Tela onde acontece a solicitação de cancelamento. Nela o prestador confirma se realmente deseja prosseguir e que está ciente de que pagará uma taxa. Além disso também é informado o prazo de revisão, valor total do pedido e a data em que ele foi solicitado.
+
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Cancelamento%20Prestador.png" alt="Cancelamento">
 
 <h2>Avaliações</h2>
 Tela onde o prestador pode ver suas avaliações e coletar feedbacks. Nela aparecem os serviços por ele prestados, os dados deles (como data, valor e cliente que os solicitou) e ao clicar em uma delas, ela se expande exibindo a nota em estrelas e os comentários realizados pelo cliente.
+
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Avalia%C3%A7%C3%A3o%20Prestador.png" alt="Avaliação">
