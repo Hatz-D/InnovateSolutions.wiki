@@ -34,7 +34,7 @@
 
 <p>Nesta janela, o site exibe uma solicitação feita por um usuário ao prestador. Aqui, o prestador pode aceitar ou recusar a solicitação.</p>
 
-<img src="" alt="Prestador Aceita/Recusa o Serviço">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Prestador%20Aceitar%20Servi%C3%A7o.png" alt="Prestador Aceita/Recusa o Serviço">
 
 <h1>Visão Compartilhada</h1>
 
