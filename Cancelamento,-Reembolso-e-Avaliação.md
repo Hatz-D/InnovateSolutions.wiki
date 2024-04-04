@@ -6,7 +6,7 @@
 
 <h2>Cancelamento</h2>
 Tela onde acontece a solicitação de cancelamento. Nela o cliente confirma se realmente deseja prosseguir e que está ciente de que pagará uma taxa. Além disso também é informado o prazo de revisão, valor total do pedido e a data em que ele foi solicitado.
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Cancelamento.png" alt="Cancelamento">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Cancelamento%20Cliente.png" alt="Cancelamento">
 
 <h2>Reembolso</h2>
 Tela onde o cliente solicita o reembolso. Nela ele deverá preencher uma caixa de texto justificando o cancelamento e enviar a justificativa para análise. Também são exibidos o valor total do serviço, o dia em que ele foi solicitado e o prazo de revisão. 
