@@ -8,7 +8,7 @@
 
 <h3>Home</h3>
 
-<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, buscar por serviços disponíveis, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
 
@@ -20,14 +20,13 @@
 
 <h3>Lista de Solicitações</h3>
 
-<p>Painel onde o cliente pode ver informações relativas às solicitações de serviço que realizou, como acompanhar a solicitação, cancelar a solicitação 
- ou avaliar a solicitação, quando tiver sido finalizada.</p>
+<p>Painel onde o cliente pode ver informações relativas às solicitações de serviço que realizou, como acompanhar ou cancelar a solicitação, e avaliá-la quando finalizada.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Pedidos%20Cliente.png" alt="Lista de solicitações">
 
 <h3>Acompanhamento da Solicitação</h3>
 
-<p>Painel onde o cliente pode acompanhar o andamento de uma solicitação de serviço, confirmar a finalização da solicitação ou cancelar a solicitação.</p>
+<p>Painel onde o cliente pode acompanhar o andamento de uma solicitação, confirmar sua finalização ou cancelá-la.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Cliente.png" alt="Acompanhamento da solicitação">
 
@@ -37,7 +36,7 @@
 
 <h3>Home</h3>
 
-<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+<p>Painel centralizado onde o prestador pode navegar pela plataforma, acessar o seu perfil ou entrar na seção de mensagens com os clientes.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
 
@@ -49,13 +48,13 @@
 
 <h3>Lista de Solicitações</h3>
 
-<p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, como acompanhar a solicitação, cancelar a solicitação ou aceitar solicitações novas.</p>
+<p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, como acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador.png" alt="Lista de solicitações">
 
 <h3>Acompanhamento da Solicitação</h3>
 
-<p>Painel onde o prestador pode acompanhar o andamento de uma solicitação de serviço ou cancelar a solicitação.</p>
+<p>Painel onde o prestador pode acompanhar o andamento ou cancelar uma solicitação. </p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
 
@@ -63,7 +62,7 @@
 
 <h3>Home</h3>
 
-<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+<p>Painel centralizado onde o cliente e prestador podem navegar pela plataforma. </p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
 
@@ -97,7 +96,7 @@
 
 <h3>Reembolso</h3>
 
-<p>Tela onde o cliente solicita o reembolso. Nela ele deverá preencher uma caixa de texto justificando o cancelamento e enviar a justificativa para análise. Também são exibidos o valor total do serviço, o dia em que ele foi solicitado e o prazo de revisão.</p>
+<p>Tela onde o cliente solicita o reembolso. Nela ele deverá preencher uma caixa de texto justificando o pedido e enviar para análise. Também são exibidos o valor total do serviço, o dia em que ele foi solicitado e o prazo de revisão.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Reembolso%20Cliente.png" alt="Reembolso">
 
