@@ -10,7 +10,7 @@
 
 <p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Perfil de usuário">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
 
 <h3>Perfil de Usuário</h3>
 
@@ -35,6 +35,12 @@
 
 <h2>Visão do Prestador</h2>
 
+<h3>Home</h3>
+
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
+
 <h3>Perfil de Usuário</h3>
 
 <p>Painel centralizado onde o prestador pode ver informações relativas ao seu perfil, alterar configurações, verificar as solicitações de serviço em andamento e solicitações a serem aceitas, opções relativas ao recebimento do pagamento e verificar as avaliações que recebeu dos clientes.</p>
@@ -55,6 +61,12 @@
 
 <h2>Visão Compartilhada</h2>
 
+<h3>Home</h3>
+
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
+
 <h3>Chat de Mensagens</h3>
 
 <p>Janela relativa ao bate-papo entre clientes e prestadores. Ambos os lados têm acesso a esse recurso.</p>
@@ -64,6 +76,24 @@
 <h1>Reembolso do Serviço</h1>
 
 <h2>Visão do Cliente</h1>
+
+<h3>Home</h3>
+
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
+
+<h3>Perfil de Usuário</h3>
+
+<p>Painel centralizado onde o cliente pode ver informações relativas ao seu perfil, alterar configurações, verificar as solicitações de serviço em andamento, as opções de pagamento, os endereços e as solicitações de reembolso.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Cliente.png" alt="Perfil de usuário">
+
+<h3>Lista de Solicitações para Reembolso</h3>
+
+<p>a</a>
+
+<img src="" alt="Lista de Solicitações para Reembolso">
 
 <h3>Reembolso</h3>
 
