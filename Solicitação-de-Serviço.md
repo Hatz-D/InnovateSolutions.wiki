@@ -2,6 +2,12 @@
 
 <h1>Visão do Cliente</h1>
 
+<h2>Home</h2>
+
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Perfil de usuário">
+
 <h2>Nova Solicitação</h2>
 
 <p>Janela na qual o usuário fornece informações básicas solicitadas pelo site, de acordo com o serviço selecionado. Isso permite a seleção preliminar de prestadores qualificados, que serão posteriormente apresentados ao cliente.</p>
