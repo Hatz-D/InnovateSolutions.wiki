@@ -1,4 +1,4 @@
-<h3>Membro do time responsável: XXXXX</h3>
+<h3>Membro do time responsável: Diogo Lourenzon Hatz</h3>
 
 <hr>
 
