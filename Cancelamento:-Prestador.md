@@ -1,3 +1,7 @@
+<h3>Membro do time responsável: XXXXX</h3>
+
+<hr>
+
 <h1>Visão do Prestador</h1>
 
 <h2>Home</h2>
