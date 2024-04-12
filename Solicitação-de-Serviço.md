@@ -36,12 +36,6 @@
 
 <h1>Visão do Prestador</h1>
 
-<h2>Prestador Aceita/Recusa o Serviço</h2>
-
-<p>Nesta janela, o site exibe uma solicitação feita por um usuário ao prestador. Aqui, o prestador pode aceitar ou recusar a solicitação.</p>
-
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Prestador%20Aceitar%20Servi%C3%A7o.png" alt="Prestador Aceita/Recusa o Serviço">
-
 <h2>Perfil de Usuário</h2>
 
 <p>Painel centralizado onde o prestador pode ver informações relativas ao seu perfil, alterar configurações, verificar as solicitações de serviço em andamento e solicitações a serem aceitas, opções relativas ao recebimento do pagamento e verificar as avaliações que recebeu dos clientes.</p>
@@ -53,6 +47,12 @@
 <p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, como acompanhar a solicitação, cancelar a solicitação ou aceitar solicitações novas.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador.png" alt="Lista de solicitações">
+
+<h2>Prestador Aceita/Recusa o Serviço</h2>
+
+<p>Nesta janela, o site exibe uma solicitação feita por um usuário ao prestador. Aqui, o prestador pode aceitar ou recusar a solicitação.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Prestador%20Aceitar%20Servi%C3%A7o.png" alt="Prestador Aceita/Recusa o Serviço">
 
 <h1>Visão Compartilhada</h1>
 
