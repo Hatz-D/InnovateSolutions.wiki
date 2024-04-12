@@ -9,6 +9,7 @@
 <li>Solicita reembolso, dentro da plataforma, caso precise;</li>
 <li>Realiza a avaliação do serviço como um todo (prestador e plataforma);</li>
 <li>Solicita cancelamento do serviço pela plataforma.</li>
+<li>Em caso de cancelamento, o cliente é reembolsado com desconto de uma taxa de cancelamento.</li>
 </ul>
 
 ## Innovate Solutions
@@ -35,5 +36,6 @@
 <li>Recebe o pagamento da plataforma ou não, caso o reembolso tenha sido pedido e aprovado;</li>
 <li>Recebe um feedback do serviço realizado por ele;</li>
 <li>Cancela a prestação do serviço.</li>
+<li>Em caso de cancelamento, dinheiro volta para o cliente e o prestador paga uma taxa de cancelamento.</li>
 </ul>
 
