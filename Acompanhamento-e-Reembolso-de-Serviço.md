@@ -29,6 +29,12 @@
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Cliente.png" alt="Acompanhamento da solicitação">
 
+<h2>Reembolso</h2>
+
+<p>Tela onde o cliente solicita o reembolso. Nela ele deverá preencher uma caixa de texto justificando o cancelamento e enviar a justificativa para análise. Também são exibidos o valor total do serviço, o dia em que ele foi solicitado e o prazo de revisão.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Reembolso%20Cliente.png" alt="Reembolso">
+
 <hr>
 
 <h1>Visão do Prestador</h1>
