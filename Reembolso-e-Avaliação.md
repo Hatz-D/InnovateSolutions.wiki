@@ -10,6 +10,12 @@
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Cancelamento%20Cliente.png" alt="Cancelamento">
 
+<h2>Home</h2>
+
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Perfil de usuário">
+
 <h2>Reembolso</h2>
 
 <p>Tela onde o cliente solicita o reembolso. Nela ele deverá preencher uma caixa de texto justificando o cancelamento e enviar a justificativa para análise. Também são exibidos o valor total do serviço, o dia em que ele foi solicitado e o prazo de revisão.</p>
