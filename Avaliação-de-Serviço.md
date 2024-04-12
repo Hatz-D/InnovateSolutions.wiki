@@ -23,12 +23,6 @@
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Pedidos%20Cliente.png" alt="Lista de solicitações">
 
-<h2>Acompanhamento da Solicitação</h2>
-
-<p>Painel onde o cliente pode acompanhar o andamento de uma solicitação de serviço, confirmar a finalização da solicitação ou cancelar a solicitação.</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Cliente.png" alt="Acompanhamento da solicitação">
-
 <h2>Avaliação do Serviço</h2>
 
 <p>Tela onde ocorre a avaliação do serviço prestado. Nela o cliente deve realizar uma avaliação de 1 a 5 estrelas e pode deixar comentários.</p>
