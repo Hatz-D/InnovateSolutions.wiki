@@ -22,7 +22,7 @@
 
 <p>Painel onde o cliente pode ver informações relativas às solicitações de serviço que realizou, como acompanhar ou cancelar a solicitação, e avaliá-la quando finalizada.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Pedidos%20Cliente.png" alt="Lista de solicitações">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Pedidos%20Cliente%202.png" alt="Lista de solicitações">
 
 <h3>Acompanhamento da Solicitação</h3>
 
@@ -50,7 +50,7 @@
 
 <p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador.png" alt="Lista de solicitações">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador%202.png" alt="Lista de solicitações">
 
 <h3>Acompanhamento da Solicitação</h3>
 
