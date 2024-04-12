@@ -93,10 +93,16 @@
 
 <p>a</a>
 
-<img src="" alt="Lista de Solicitações para Reembolso">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Reembolso-Lista.png" alt="Lista de Solicitações para Reembolso">
 
 <h3>Reembolso</h3>
 
 <p>Tela onde o cliente solicita o reembolso. Nela ele deverá preencher uma caixa de texto justificando o cancelamento e enviar a justificativa para análise. Também são exibidos o valor total do serviço, o dia em que ele foi solicitado e o prazo de revisão.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Reembolso%20Cliente.png" alt="Reembolso">
+
+<h3>Acompanhamento do Reembolso</h3>
+
+<p>a</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Reembolso%20-%20Acompanhar.png" alt="Acompanhamento do Reembolso">
