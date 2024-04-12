@@ -1,4 +1,4 @@
-<h3>Membro do time responsável: XXXXX</h3>
+<h3>Membro do time responsável: Nicolas Fernandes Melnik</h3>
 
 <hr>
 
