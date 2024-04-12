@@ -6,7 +6,7 @@
 
 <h2>Home</h2>
 
-<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, pelo perfil.</p>
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Perfil de usuário">
 
