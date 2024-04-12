@@ -48,7 +48,7 @@
 
 <h3>Lista de Solicitações</h3>
 
-<p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, como acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
+<p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador.png" alt="Lista de solicitações">
 
