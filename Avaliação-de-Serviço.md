@@ -6,7 +6,7 @@
 
 <h2>Home</h2>
 
-<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+<p>Painel centralizado onde o cliente pode navegar pela plataforma, buscar por serviços disponíveis, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
 
@@ -18,8 +18,7 @@
 
 <h2>Lista de Solicitações</h2>
 
-<p>Painel onde o cliente pode ver informações relativas às solicitações de serviço que realizou, como acompanhar a solicitação, cancelar a solicitação 
- ou avaliar a solicitação, quando tiver sido finalizada.</p>
+<p>Painel onde o cliente pode ver informações relativas às solicitações de serviço que realizou, como acompanhar uma solicitação, cancelá-la, ou avaliar uma solicitação, quando finalizada.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Pedidos%20Cliente.png" alt="Lista de solicitações">
 
@@ -35,7 +34,7 @@
 
 <h2>Home</h2>
 
-<p>Painel centralizado onde o cliente pode navegar pela plataforma, como através dos serviços disponíveis na plataforma, acessar o seu perfil ou entrar na seção de mensagens com prestadores.</p>
+<p>Painel centralizado onde o prestador pode navegar pela plataforma, acessar o seu perfil ou entrar na seção de mensagens com os clientes.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
 
