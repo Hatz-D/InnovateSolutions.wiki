@@ -31,6 +31,7 @@
 <ul>
 <li>Dialoga com os clientes, para obter informações adicionais do serviço;</li>
 <li>Realiza a prestação de um serviço;</li>
+<li>Confirma o início da realização do serviço;</li>
 <li>Recebe o pagamento da plataforma ou não, caso o reembolso tenha sido pedido e aprovado;</li>
 <li>Recebe um feedback do serviço realizado por ele;</li>
 <li>Cancela a prestação do serviço.</li>
