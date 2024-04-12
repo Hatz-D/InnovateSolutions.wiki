@@ -13,7 +13,7 @@
 <ul>
 <li> 🤖 <a href="https://github.com/Hatz-D/InnovateSolutions/wiki/Solicita%C3%A7%C3%A3o-de-Servi%C3%A7o"> Solicitação de Serviço</a></li>
 <li> 🤖 <a href="https://github.com/Hatz-D/InnovateSolutions/wiki/Acompanhamento-e-Reembolso-de-Servi%C3%A7o"> Acompanhamento e Reembolso</a></li>
-<li> 🤖 <a href="https://github.com/Hatz-D/InnovateSolutions/wiki/Reembolso-e-Avalia%C3%A7%C3%A3o"> Reembolso e Avaliação</a></li>
+<li> 🤖 <a href="https://github.com/Hatz-D/InnovateSolutions/wiki/Avalia%C3%A7%C3%A3o-de-Servi%C3%A7o"> Avaliação de Serviço</a></li>
 <li> 🤖 <a href="https://github.com/Hatz-D/InnovateSolutions/wiki/Cancelamento:-Cliente"> Cancelamento: Cliente</a></li>
 <li> 🤖 <a href="https://github.com/Hatz-D/InnovateSolutions/wiki/Cancelamento:-Prestador"> Cancelamento: Prestador</a></li>
 </ul>
