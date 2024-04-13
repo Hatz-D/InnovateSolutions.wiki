@@ -28,7 +28,7 @@
 
 <h2>Envio da Solicitação</h2>
 
-<p>Nesta janela, o cliente poderá realizar o envio da solicitação de serviço desejado. A confirmação do serviço somente será realizada após o seu pagamento.</p>
+<p>Nesta janela, o cliente poderá realizar o envio da solicitação de serviço desejado. A confirmação do serviço somente será realizada após a confimação que o prestador pode realizar o serviço e que o pagamento também tenha sido confirmado.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Envio%20da%20Solicita%C3%A7%C3%A3o.png" alt="Envio da Solicitação">
 
