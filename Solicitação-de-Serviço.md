@@ -10,7 +10,7 @@
 
 <h2>Nova Solicitação</h2>
 
-<p>Janela na qual o usuário fornece informações básicas solicitadas pelo site, de acordo com o serviço selecionado. Isso permite a seleção preliminar de prestadores qualificados, que serão posteriormente apresentados ao cliente.</p>
+<p>Janela na qual o usuário fornece informações básicas solicitadas pelo site, de acordo com o serviço selecionado.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Detalhes%20Servi%C3%A7o.png" alt="Nova Solicitação">
 
@@ -22,7 +22,7 @@
 
 <h2>Prestadores Disponíveis</h2>
 
-<p>Nesta janela, o site exibe os prestadores qualificados para o serviço, permitindo que o cliente escolha conforme sua necessidade.</p>
+<p>Nesta janela, o site exibe os prestadores qualificados para o serviço, permitindo que o cliente escolha conforme sua necessidade. Esses prestadores são pré selecionados pela plataforma a partir das informações e detalhes adicionais do serviço, informados anteriormente pelo cliente.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Escolhe%20Prestador.png" alt="Prestadores Disponíveis">
 
