@@ -62,7 +62,7 @@
 
 <hr>
 
-<h3>Visão Compartilhada</h3>
+<h1>Visão Compartilhada</h1>
 
 <h2>Chat de Mensagens</h2>
 
