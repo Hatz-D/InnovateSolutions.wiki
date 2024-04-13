@@ -38,7 +38,7 @@
 
 <h2>Chat de Mensagens</h2>
 
-<p>Janela destinada à troca de mensagens entre clientes e prestadores. Ambos os lados têm acesso a esse recurso e podem se comunicar desde a solicitação até a finalização do serviço.</p>
+<p>Janela destinada à troca de mensagens entre clientes e prestadores. Ambos os lados têm acesso a esse recurso e podem se comunicar para se entenderem de maneira mais fácil.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Chat%20de%20Texto.png" alt="Chat de mensagens">
 
