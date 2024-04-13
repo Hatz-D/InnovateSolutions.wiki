@@ -54,7 +54,7 @@
 
 <p>Janela que apresenta as opções de pagamento disponíveis. O cliente deve selecionar uma forma de pagamento para confirmar a solicitação mediante ao pagamento.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Pagamento.png" alt="Pagamento">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Pagamento.png" alt="Pagamento">
 
 <hr>
 
