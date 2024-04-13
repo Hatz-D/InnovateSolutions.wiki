@@ -64,20 +64,6 @@
 
 <hr>
 
-<h2>Visão Compartilhada</h2>
-
-<h3>Home</h3>
-
-<p>Painel centralizado onde o cliente e prestador podem navegar pela plataforma. </p>
-
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
-
-<h3>Chat de Mensagens</h3>
-
-<p>Janela relativa ao bate-papo entre clientes e prestadores. Ambos os lados têm acesso a esse recurso.</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Chat%20de%20Texto.png" alt="Chat de mensagens">
-
 <h1>Reembolso do Serviço</h1>
 
 <h2>Visão do Cliente</h1>
