@@ -34,6 +34,12 @@
 
 <h2>Visão do Prestador</h2>
 
+<h3>Inicia Serviço</h3>
+
+<p>O prestador informa a plataforma que começou a realizar o serviço</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Prestador%20Come%C3%A7a%20Servi%C3%A7o.png" alt="Prestador Inicia Serviço">
+
 <h3>Home</h3>
 
 <p>Painel centralizado onde o prestador pode navegar pela plataforma, acessar o seu perfil ou entrar na seção de mensagens com os clientes.</p>
@@ -54,9 +60,9 @@
 
 <h3>Acompanhamento da Solicitação</h3>
 
-<p>Painel onde o prestador pode acompanhar o andamento ou cancelar uma solicitação. </p>
+<p>Painel onde o prestador pode acompanhar o andamento ou cancelar uma solicitação.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
 
 <h2>Visão Compartilhada</h2>
 
