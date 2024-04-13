@@ -96,4 +96,4 @@
 
 <p>Tela onde o cliente pode acompanhar o andamento de um reembolso solicitado.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Reembolso%20-%20Acompanhar.png" alt="Acompanhamento do Reembolso">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Acomp_Reembolso_Cli.png" alt="Acompanhamento do Reembolso">
