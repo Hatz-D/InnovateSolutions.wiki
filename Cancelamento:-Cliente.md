@@ -22,12 +22,6 @@
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Cliente_lista_pedido.png" alt="Lista de solicitações">
 
-<h2>Acompanhamento da Solicitação</h2>
-
-<p>Painel onde o cliente pode acompanhar o andamento de uma solicitação de serviço, confirmar a finalização da solicitação ou cancelar a solicitação.</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Cliente.png" alt="Acompanhamento da solicitação">
-
 <h2>Cancelamento</h2>
 
 <p>Tela onde acontece a solicitação de cancelamento. Nela o cliente confirma se realmente deseja prosseguir e que está ciente de que pagará uma taxa. Além disso também é informado o prazo de revisão, valor total do pedido e a data em que ele foi solicitado.</p>
