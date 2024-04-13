@@ -34,6 +34,16 @@
 
 <hr>
 
+<h1>Visão Compartilhada</h1>
+
+<h2>Chat de Mensagens</h2>
+
+<p>Janela destinada à troca de mensagens entre clientes e prestadores. Ambos os lados têm acesso a esse recurso e podem se comunicar desde a solicitação até a finalização do serviço.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Chat%20de%20Texto.png" alt="Chat de mensagens">
+
+<hr>
+
 <h1>Visão do Prestador</h1>
 
 <h2>Home</h2>
@@ -59,16 +69,6 @@
 <p>Nesta janela, o site exibe uma solicitação feita por um usuário ao prestador. Aqui, o prestador pode aceitar ou recusar a solicitação.</p>
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Prestador%20Aceitar%20Servi%C3%A7o.png" alt="Prestador Aceita/Recusa o Serviço">
-
-<hr>
-
-<h1>Visão Compartilhada</h1>
-
-<h2>Chat de Mensagens</h2>
-
-<p>Janela destinada à troca de mensagens entre clientes e prestadores. Ambos os lados têm acesso a esse recurso e podem se comunicar desde a solicitação até a finalização do serviço.</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Chat%20de%20Texto.png" alt="Chat de mensagens">
 
 <hr>
 
