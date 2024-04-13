@@ -26,13 +26,13 @@
 
 <h3>Inicia Serviço</h3>
 
-<p>O prestador informa a plataforma que começou a realizar o serviço</p>
+<p>Tela de acompanhamento de determinado serviço onde o prestador informa a plataforma que começou a realizar o serviço ou cancela o serviço.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Prestador%20Come%C3%A7a%20Servi%C3%A7o.png" alt="Prestador Inicia Serviço">
 
 <h3>Acompanhamento da Solicitação</h3>
 
-<p>Painel onde o prestador pode acompanhar o andamento ou cancelar uma solicitação.</p>
+<p>Painel onde o prestador pode acompanhar o andamento do serviço ou pode cancelar um serviço em andamento.</p>
 
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
 
