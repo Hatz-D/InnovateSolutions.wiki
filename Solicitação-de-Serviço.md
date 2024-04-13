@@ -26,6 +26,12 @@
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Escolhe%20Prestador.png" alt="Prestadores Disponíveis">
 
+<h2>Envio da Solicitação</h2>
+
+<p>Nesta janela, o cliente poderá realizar o envio da solicitação de serviço desejado. A confirmação do serviço somente será realizada após o seu pagamento.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Envio%20da%20Solicita%C3%A7%C3%A3o.png" alt="Envio da Solicitação">
+
 <h2>Chat de Mensagens</h2>
 
 <p>Janela destinada à troca de mensagens entre clientes e prestadores. Ambos os lados têm acesso a esse recurso e podem se comunicar desde a solicitação até a finalização do serviço.</p>
