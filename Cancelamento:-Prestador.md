@@ -20,13 +20,7 @@
 
 <p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, como acompanhar a solicitação, cancelar a solicitação ou aceitar solicitações novas.</p>
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador%203.png" alt="Lista de solicitações">
-
-<h2>Acompanhamento da Solicitação</h2>
-
-<p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prestador_lista_pedido.png" alt="Lista de solicitações">
 
 <h2>Cancelamento</h2>
 
