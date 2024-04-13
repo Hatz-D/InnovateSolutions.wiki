@@ -11,7 +11,7 @@ Fluxo de como acontece o serviço.
 ## Avaliação de um Serviço
 Cliente realiza ou não uma avaliação do serviço.
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Processo%20de%20Neg%C3%B3cio%20-%20Avaliacao.png" alt="Processo de Negócio - Avaliação">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Avaliacao_Servico.png" alt="Processo de Negócio - Avaliação">
 
 ## Cancelamento de um Serviço pelo Cliente
 Cliente cancela o Serviço.
