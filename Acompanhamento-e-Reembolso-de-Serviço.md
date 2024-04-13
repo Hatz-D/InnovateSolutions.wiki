@@ -4,6 +4,38 @@
 
 <h1>Acompanhamento do Serviço</h1>
 
+<h2>Visão do Prestador</h2>
+
+<h3>Home</h3>
+
+<p>Painel centralizado onde o prestador pode navegar pela plataforma, acessar o seu perfil ou entrar na seção de mensagens com os clientes.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
+
+<h3>Perfil de Usuário</h3>
+
+<p>Painel centralizado onde o prestador pode ver informações relativas ao seu perfil, alterar configurações, verificar as solicitações de serviço em andamento e solicitações a serem aceitas, opções relativas ao recebimento do pagamento e verificar as avaliações que recebeu dos clientes.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Prestador.png" alt="Perfil de usuário">
+
+<h3>Lista de Solicitações</h3>
+
+<p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
+
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador%203.png" alt="Lista de solicitações">
+
+<h3>Inicia Serviço</h3>
+
+<p>O prestador informa a plataforma que começou a realizar o serviço</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Prestador%20Come%C3%A7a%20Servi%C3%A7o.png" alt="Prestador Inicia Serviço">
+
+<h3>Acompanhamento da Solicitação</h3>
+
+<p>Painel onde o prestador pode acompanhar o andamento ou cancelar uma solicitação.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
+
 <h2>Visão do Cliente</h2>
 
 <h3>Home</h3>
@@ -31,38 +63,6 @@
 <img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Acompanhamento%20Cliente.png" alt="Acompanhamento da solicitação">
 
 <hr>
-
-<h2>Visão do Prestador</h2>
-
-<h3>Inicia Serviço</h3>
-
-<p>O prestador informa a plataforma que começou a realizar o serviço</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Prestador%20Come%C3%A7a%20Servi%C3%A7o.png" alt="Prestador Inicia Serviço">
-
-<h3>Home</h3>
-
-<p>Painel centralizado onde o prestador pode navegar pela plataforma, acessar o seu perfil ou entrar na seção de mensagens com os clientes.</p>
-
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Home">
-
-<h3>Perfil de Usuário</h3>
-
-<p>Painel centralizado onde o prestador pode ver informações relativas ao seu perfil, alterar configurações, verificar as solicitações de serviço em andamento e solicitações a serem aceitas, opções relativas ao recebimento do pagamento e verificar as avaliações que recebeu dos clientes.</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Prestador.png" alt="Perfil de usuário">
-
-<h3>Lista de Solicitações</h3>
-
-<p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
-
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Solicita%C3%A7%C3%B5es%20Prestador%203.png" alt="Lista de solicitações">
-
-<h3>Acompanhamento da Solicitação</h3>
-
-<p>Painel onde o prestador pode acompanhar o andamento ou cancelar uma solicitação.</p>
-
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Acompanhamento%20Prestador.png" alt="Acompanhamento da solicitação">
 
 <h2>Visão Compartilhada</h2>
 
