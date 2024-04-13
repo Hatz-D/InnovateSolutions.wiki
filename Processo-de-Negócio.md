@@ -16,10 +16,10 @@ Cliente realiza ou não uma avaliação do serviço, a qual será validada e rep
 ## Cancelamento de um Serviço pelo Cliente
 Cliente decide cancelar o serviço, em que será cobrado uma taxa de cancelamento e o prestador é notificado do cancelamento.
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Processo%20de%20Neg%C3%B3cio%20-%20Cancelamento%20Cli.png" alt="Processo de Negócio - Cancelamento Cliente">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Processo%20de%20Neg%C3%B3cio%20-%20Cancelamento_Cliente.png" alt="Processo de Negócio - Cancelamento Cliente">
 
 ## Cancelamento de um Serviço pelo Prestador
 Prestador decide cancelar o serviço, em que será cobrado uma taxa de cancelamento e o cliente é notificado do cancelamento.
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Processo%20de%20Neg%C3%B3cio%20-%20Cancelamento%20Prestado.png" alt="Processo de Negócio - Cancelamento Prestador">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Processo%20de%20Neg%C3%B3cio%20-%20Cancelamento_Prestador.png" alt="Processo de Negócio - Cancelamento Prestador">
 
