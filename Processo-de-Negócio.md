@@ -6,7 +6,7 @@ Cliente realiza uma Solicitação de algum serviço.
 ## Acompanhamento do Serviço
 Fluxo de como acontece o serviço.
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Processo%20de%20Neg%C3%B3cio%20-%20Servi%C3%A7o.png" alt="Processo de Negócio - Serviço">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Processo%20de%20Neg%C3%B3cio%20-%20Acompanhamento.png" alt="Processo de Negócio - Serviço">
 
 ## Avaliação de um Serviço
 Cliente realiza ou não uma avaliação do serviço.
