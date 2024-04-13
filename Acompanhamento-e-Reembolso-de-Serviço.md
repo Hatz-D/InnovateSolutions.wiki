@@ -22,7 +22,7 @@
 
 <p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, acompanhar uma solicitação, cancelá-la, ou aceitar novas solicitações.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Cliente_lista_pedido.png" alt="Lista de solicitações">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prestador_lista_pedido.png" alt="Lista de solicitações">
 
 <h3>Inicia Serviço</h3>
 
