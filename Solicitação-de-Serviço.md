@@ -26,11 +26,29 @@
 
 <img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Escolhe%20Prestador.png" alt="Prestadores Disponíveis">
 
+<h2>Chat de Mensagens</h2>
+
+<p>Janela destinada à troca de mensagens entre clientes e prestadores. Ambos os lados têm acesso a esse recurso e podem se comunicar desde a solicitação até a finalização do serviço.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Chat%20de%20Texto.png" alt="Chat de mensagens">
+
+<h3>Perfil de Usuário</h3>
+
+<p>Painel centralizado onde o cliente pode ver informações relativas ao seu perfil, alterar configurações, verificar as solicitações de serviço em andamento, as opções de pagamento, os endereços e as solicitações de reembolso.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Cliente.png" alt="Perfil de usuário">
+
+<h2>Lista de Solicitações</h2>
+
+<p>Painel onde o cliente pode ver informações relativas às solicitações de serviço que realizou, como acompanhar ou cancelar a solicitação, e avaliá-la quando finalizada.</p>
+
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Pagamento2.png" alt="Lista de pagamento">
+
 <h2>Pagamento</h2>
 
 <p>Janela que apresenta as opções de pagamento disponíveis. O cliente deve selecionar uma forma de pagamento para confirmar a solicitação mediante ao pagamento.</p>
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Pagamento.png" alt="Pagamento">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipos%20-%20Pagamento.png" alt="Pagamento">
 
 <hr>
 
