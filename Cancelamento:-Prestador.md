@@ -26,4 +26,4 @@
 
 <p>Tela onde acontece a solicitação de cancelamento. Nela o prestador confirma se realmente deseja prosseguir e que está ciente de que pagará uma taxa. Além disso também é informado o prazo de revisão, valor total do pedido e a data em que ele foi solicitado.</p>
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Cancelamento%20Prestador.png" alt="Cancelamento">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Imagens/Protótipos/Prot%C3%B3tipo%20-%20Cancelamento%20Prestador.png" alt="Cancelamento">
