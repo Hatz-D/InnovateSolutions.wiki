@@ -8,19 +8,19 @@
 
 <p>Painel centralizado onde o prestador pode navegar pela plataforma, acessar o seu perfil ou entrar na seção de mensagens com os clientes.</p>
 
-<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Perfil de usuário">
+<img src="https://github.com/Hatz-D/InnovateSolutions/blob/main/src/Imagens/Protótipos/Prot%C3%B3tipo%20-%20Home%20Page.png" alt="Perfil de usuário">
 
 <h2>Perfil de Usuário</h2>
 
 <p>Painel centralizado onde o prestador pode ver informações relativas ao seu perfil, alterar configurações, verificar as solicitações de serviço em andamento e solicitações a serem aceitas, opções relativas ao recebimento do pagamento e verificar as avaliações que recebeu dos clientes.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prot%C3%B3tipo%20-%20Perfil%20Prestador.png" alt="Perfil de usuário">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Imagens/Protótipos/Prot%C3%B3tipo%20-%20Perfil%20Prestador.png" alt="Perfil de usuário">
 
 <h2>Lista de Solicitações</h2>
 
 <p>Painel onde o prestador pode ver informações relativas às solicitações de serviço que realizou, como acompanhar a solicitação, cancelar a solicitação ou aceitar solicitações novas.</p>
 
-<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Prestador_lista_pedido.png" alt="Lista de solicitações">
+<img src="https://raw.githubusercontent.com/Hatz-D/InnovateSolutions/main/src/Imagens/Protótipos/Prestador_lista_pedido.png" alt="Lista de solicitações">
 
 <h2>Cancelamento</h2>
 
